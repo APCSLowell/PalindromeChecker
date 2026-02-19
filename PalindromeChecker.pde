@@ -11,6 +11,7 @@ public void setup()
     else
     {
       System.out.println(lines[i] + " is NOT a palindrome.");
+      System.out.println("Changes made by teju");
     }
   }
 }
